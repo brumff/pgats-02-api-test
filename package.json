@@ -1,0 +1,29 @@
+{
+  "name": "pgats-02-api-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "mocha ./test/**/*.test.js --timeout=200000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brumff/pgats-02-api-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/brumff/pgats-02-api-test/issues"
+  },
+  "homepage": "https://github.com/brumff/pgats-02-api-test#readme",
+  "dependencies": {
+    "chai": "^6.2.0",
+    "dotenv": "^17.2.3",
+    "mocha": "^11.7.4",
+    "supertest": "^7.1.4"
+  }
+}
